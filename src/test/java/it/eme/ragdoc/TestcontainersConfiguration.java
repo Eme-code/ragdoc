@@ -8,7 +8,7 @@ import org.testcontainers.postgresql.PostgreSQLContainer;
 import org.testcontainers.utility.DockerImageName;
 
 @TestConfiguration(proxyBeanMethods = false)
-class TestcontainersConfiguration {
+public class TestcontainersConfiguration {
 
 	/*@Bean
 	@ServiceConnection
@@ -19,7 +19,7 @@ class TestcontainersConfiguration {
 	@Bean
 	@ServiceConnection
 	PostgreSQLContainer pgvectorContainer() {
-		return new PostgreSQLContainer(DockerImageName.parse("pgvector/pgvector:pg16"));
+		return new PostgreSQLContainer(DockerImageName.parse("pgvector/pgvector:0.8.6-pg17"));
 	}
 
 	@Bean

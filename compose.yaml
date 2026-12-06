@@ -1,0 +1,14 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.6-pg17
+    environment:
+      POSTGRES_DB: ragdoc
+      POSTGRES_USER: ragdoc
+      POSTGRES_PASSWORD: ragdoc
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+
+volumes:
+  dbdata:
